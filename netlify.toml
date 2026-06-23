@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  directory = "dist"
+  included_files = ["dist/server.js"]
+
+[[redirects]]
+  from = "/api/*"
+  status = 200
+  force = true
