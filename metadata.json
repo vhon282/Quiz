@@ -1,0 +1,6 @@
+{
+  "name": "DepEd MATATAG Quiz Generator",
+  "description": "Interactive Grade 4 & 5 formative, summative, and diagnostic quiz builder and practice platform aligned with the DepEd MATATAG Curriculum for Term 1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
